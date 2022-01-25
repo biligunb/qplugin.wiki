@@ -11,6 +11,6 @@
 
 - **Суулгалт** - `Woocommerce plugin`-ыг бусад `plugin` шиг л суулгаж болно. `Wordpress Dashboard`-ын `Plugins`-аас `Woocommerce plugin`-ыг хайж олоод `install` болон `activate` товчийг дархад л болно.
 - **Тохируулалт** - `Woocommerce` суулгах үед `Setup Wizard`-аар дамжуулан өөрийн дэлгүүрийн үндсэн тохиргоог хийнэ.
-- **Wordpress Theme Integration** - `Woocommerce` нь `Wordpress`-тэй сайн зохицож ажилладаг учраас `Wordpress Themes`-тэй сайн зохицож ажилладаг. 
+- **Wordpress Theme Integration** - `Woocommerce` нь `Wordpress`-тэй сайн зохицож ажилладаг учраас `Wordpress Themes`-тэй ч гэсэн сайн зохицож ажилладаг. 
 
 
