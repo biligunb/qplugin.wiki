@@ -1,2 +1,2 @@
-# Welcome to the qpay wiki!
-# test
+Welcome to the qpay wiki!
+# Abount QPAY
