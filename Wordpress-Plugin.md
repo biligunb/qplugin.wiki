@@ -11,12 +11,6 @@
  - [Code Canyon](https://codecanyon.net/) - зөвхөн үнэтэй `plugin`-уудын олох боломжтой сайт юм.
  - `third-party developers` - ихэнх хөгжүүлэгчид өөрсдийн сайтаар дамжуулан `plugin`-уудыг зардаг. 
 
-# Wordpress Plugin хэрхэн суулгах вэ?
-
-`Wordpress Admin` сайтын `Plugins` > `Add New` гэж ороод хүссэн `plugin`-аа нэмэх боломжтой. 
-
-![Plugins > Add New](https://www.wpbeginner.com/wp-content/uploads/2017/01/searchplugins.png)
-
 # Wordpress Plugin суулгахаас өмнө юуг анхаарах хэрэгтэй вэ?
 
 `Wordpress Plugin` суулгасанаар таны `Wordpress` сайтад `third-party` код нэмэгддэг учраас ямар нэг `plugin` суулгахдаа болгоомжтой байх хэрэгтэй. 
@@ -33,6 +27,12 @@
 - `Plugin`-ны хамгийн сүүлд шинэчлэгдсэн хугацаа болон `maintenance` байгаа эсэхийг шалгах
 
 ![](https://kinsta.com/wp-content/uploads/2017/09/what-is-a-wordpress-plugin-2.png)
+
+# Wordpress Plugin хэрхэн суулгах вэ?
+
+`Wordpress Admin` сайтын `Plugins` > `Add New` гэж ороод хүссэн `plugin`-аа нэмэх боломжтой. 
+
+![Plugins > Add New](https://www.wpbeginner.com/wp-content/uploads/2017/01/searchplugins.png)
 
 Мөн та өөөрийн `Wordpress Plugin`-г хөгжүүлэн ашиглах боломжтой бөгөөд хэрхэн хөгжүүлэх талаар мэдэхийг хүсвэл [Wordpress Plugin Handbook](https://developer.wordpress.org/plugins/)-ыг уншаарай.
 
