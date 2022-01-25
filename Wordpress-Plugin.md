@@ -30,10 +30,53 @@
 
 # Wordpress Plugin хэрхэн суулгах вэ?
 
-`Wordpress Admin` сайтын `Plugins` > `Add New` гэж ороод хүссэн `plugin`-аа нэмэх боломжтой. 
+## 1. Wordpress Admin Dashboard ашиглан Wordpress Plugin хэрхэн суулгах вэ?
 
-![Plugins > Add New](https://www.wpbeginner.com/wp-content/uploads/2017/01/searchplugins.png)
+Өөрийн `dashboard`-наас `Wordpress Plugin` суулгах нь хамгийн хялбар арга юм. `Plugins` цэсний `Add New` товчийг дарж `Plugins` хуудас руу орно. Суулгах хэрэгтэй байгаа `plugin`-аа сонгоод `Install Now` товчийг дарна.
 
-Мөн та өөөрийн `Wordpress Plugin`-г хөгжүүлэн ашиглах боломжтой бөгөөд хэрхэн хөгжүүлэх талаар мэдэхийг хүсвэл [Wordpress Plugin Handbook](https://developer.wordpress.org/plugins/)-ыг уншаарай.
+![](https://kinsta.com/wp-content/uploads/2016/09/add-plugin-wordpress-dashboard-1.jpg)
 
+Суулгасаны дараа `Active` товчийг дарна.
 
+![](https://kinsta.com/wp-content/uploads/2016/09/activate-wordpress-plugin-1-1.png)
+
+Одоо та суулгасан `plugin`-аа ашиглах боломжтой.
+
+## 2. SFTP ашиглан Wordpress Plugin хэрхэн суулгах вэ?
+Хоёр дахь арга бол `Secure File Transfer Protocol` ашиглан `Wordpress Plugin`-ыг гараар суулгах юм. [Wordpress.org](https://wordpress.org/) сайтаас суулгах `plugin`-аа хайж олно. Тэгээд татаж авна.
+
+![](https://kinsta.com/wp-content/uploads/2016/09/wordpress-repository-search-plugin-1.png)
+
+![](https://kinsta.com/wp-content/uploads/2016/09/download-yoast-plugin-1.jpg)
+
+Татаж авсан `zip` файлаа задлаад `FTP client` ашиглан `/public/wp-content/plugins` хавтас руу хуулна.
+
+![](https://kinsta.com/wp-content/uploads/2016/09/install-wordpress-plugin-sftp-1.png) 
+
+Одоо та `Dashboard`-оосоо `Plugins` > `Installed Plugins` цэснээс харж болно.
+
+![](https://kinsta.com/wp-content/uploads/2016/09/activate-plugin-sftp-1.jpg)
+
+`Active` хийсэнээр та `plugin`-аа ашиглах боломжтой болно.
+
+## 3. WP-CLI ашиглан Wordpress Plugin хэрхэн суулгах вэ?
+
+`Wordpress`-г `manage` хийхэд зориулсан `command line tool` болох `WP-CLI` ашиглан `Wordpress Plugin`-ыг суулгаж болно. Ингэхдээ [wordpress.org](https://wordpress.org/) сайтаас суулгах `plugin`-аа хайж олно. Тэгээд `URL`-ын сүүлд байрлах хавтасын хуулж авах хэрэгтэй.
+
+![](https://kinsta.com/wp-content/uploads/2016/09/wp-cli-install-plugin-name-1.png)
+
+Одоо дараах командыг ашиглан суулгана.
+
+```
+wp plugin install wordpress-seo
+```
+
+![](https://kinsta.com/wp-content/uploads/2016/09/wp-plugin-install-wp-cli-1.png)
+
+Одоо `activate` хийх командыг ажиллуулна.
+
+```
+wp plugin activate wordpress-seo
+```
+
+![](https://kinsta.com/wp-content/uploads/2016/09/activate-plugin-wp-cli-1.png)
