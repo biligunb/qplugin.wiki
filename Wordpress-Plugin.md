@@ -32,7 +32,7 @@
 
 ## 1. Wordpress Admin Dashboard ашиглан Wordpress Plugin хэрхэн суулгах вэ?
 
-Өөрийн `dashboard`-наас `Wordpress Plugin` суулгах нь хамгийн хялбар арга юм. `Plugins` цэсний `Add New` товчийг дарж `Plugins` хуудас руу орно. Суулгах хэрэгтэй байгаа `plugin`-аа сонгоод `Install Now` товчийг дарна.
+Өөрийн `dashboard`-наас `Wordpress Plugin` суулгах нь хамгийн хялбар арга юм. Гэхдээ `Dashboard`-аас суулгах хоёр арга бий. Эхний арга бол `Plugins` цэсний `Add New` товчийг дарж `Plugins` хуудас руу орно. Суулгах хэрэгтэй байгаа `plugin`-аа сонгоод `Install Now` товчийг дарна.
 
 ![](https://kinsta.com/wp-content/uploads/2016/09/add-plugin-wordpress-dashboard-1.jpg)
 
@@ -41,6 +41,18 @@
 ![](https://kinsta.com/wp-content/uploads/2016/09/activate-wordpress-plugin-1-1.png)
 
 Одоо та суулгасан `plugin`-аа ашиглах боломжтой.
+
+Харин хоёр дахь арга бол `Plugins` цэсний `Add New` товчийг дарж `Plugins` хуудас руу орно. Хуудасны дээр байрлах `Plugins title`-ын хажууд байрлах `Upload Plugin` товчийг дарна.  
+
+![](https://www.wpbeginner.com/wp-content/uploads/2020/02/uploadpluginbutton.png)
+
+[Wordpress.org](https://wordpress.org/) сайтаас суулгах `plugin`-аа хайж олно. Тэгээд татаж авна.
+
+![](https://kinsta.com/wp-content/uploads/2016/09/wordpress-repository-search-plugin-1.png)
+
+![](https://kinsta.com/wp-content/uploads/2016/09/download-yoast-plugin-1.jpg)
+
+`Upload Plugin` дарсаны дараах `Choose File`-ыг дарж татаж авсан `zip` файлаа сонгоно. Тэгээд `Install Now` товчийг дарна. Үүний дараа `Active Plugin` товч гарч ирэх ба энэ товчийг дарсанаар `plugin` ашиглахад бэлэн болно.
 
 ## 2. SFTP ашиглан Wordpress Plugin хэрхэн суулгах вэ?
 Хоёр дахь арга бол `Secure File Transfer Protocol` ашиглан `Wordpress Plugin`-ыг гараар суулгах юм. [Wordpress.org](https://wordpress.org/) сайтаас суулгах `plugin`-аа хайж олно. Тэгээд татаж авна.
