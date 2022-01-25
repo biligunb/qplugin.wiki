@@ -8,7 +8,7 @@
 
 ## What is a PHP File?
 
-- PHP files can contain text, HTML, CSS, JavaScript, and PHP code
+- PHP files can contain text, CSS, JavaScript, HTML, and PHP code
 - PHP code is executed on the server, and the result is returned to the browser as plain HTML
 - PHP files have extension ".php"
 
