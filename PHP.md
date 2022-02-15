@@ -1,27 +1,27 @@
-### PHP гэж юу вэ? [дэлгэрэнгүй]
+## PHP гэж юу вэ? [дэлгэрэнгүй]
    - _Script_ маягийн хэл ба ялангуяа _HTML_ кодчилолд суурилж вэб хөгжүүлэлтэнд хэрэглэгддэг хэл юм.
    - _PHP -> Personal Home Page_ гэсэн үгийн товчлол байсан бөгөөд РНР 3-с хойш **PHP: Hypertext Preprocessor**  болсон
    - Нээлттэй эхийн (Open Source) бөгөөд ихэвчлэн вэб сервер дээр суурилагдан ажилладаг бөгөөд сервер дээр хөрвүүлэгдсэний дараа РНР кодоос HTML хуудас бүтээгдэн бидэнд харагддаг
 
-## What is a PHP File?
+## PHP файл гэж юу вэ?
 
-- PHP files can contain text, CSS, JavaScript, HTML, and PHP code
-- PHP code is executed on the server, and the result is returned to the browser as plain HTML
-- PHP files have extension ".php"
+- PHP файлууд нь текст, CSS, JavaScript, HTML, PHP код агуулсан байж болно.
+- PHP кодыг сервер дээр ажиллуулж, үр дүнг энгийн HTML хэлбэрээр хөтөч рүү буцаана.
+- PHP файлууд нь ".php" өргөтгөлтэй байдаг.
 
-## What Can PHP Do?
-- PHP can generate dynamic page content
-- PHP can create, open, read, write, delete, and close files on the server
-- PHP can collect form data
-- PHP can send and receive cookies
-- PHP can add, delete, modify data in your database
-- PHP can be used to control user-access
-- PHP can encrypt data
+## PHP юу хийж чадах вэ?
+- PHP нь динамик хуудасны контент үүсгэх боломжтой.
+- PHP сервер дээр файл үүсгэх, нээх, унших, бичих, устгах, хаах боломжтой.
+- PHP маягтын өгөгдлийг цуглуулах боломжтой.
+- PHP күүки илгээж, хүлээн авах боломжтой.
+- PHP нь таны мэдээллийн санд өгөгдөл нэмэх, устгах, өөрчлөх боломжтой.
+- Хэрэглэгчийн хандалтыг хянахын тулд РНР ашиглаж болно.
+- PHP нь өгөгдлийг шифрлэх боломжтой
 
-## What is $this in PHP?
+## PHP дээрх $this-ын талаар
 
-In PHP, "this" keyword references the current object of the class.
-The "this" keyword is only available within a class. It doesn’t exist outside of the class. If you attempt to use the $this outside of a class, you’ll get an error.
+PHP-д "this" түлхүүр үг нь тухайн class-ын одоогийн объектыг заадаг.
+"this" түлхүүр үг нь зөвхөн class дотор хүчинтэй.Тиймээс class-ын гадна оршдоггүй. Хэрэв та $this-г class-аас гадуур ашиглахыг оролдвол алдаа гарна.
 ```php
 <?php
   $this->property
@@ -74,7 +74,7 @@ public function deposit($amount)
 ?>
 ```
 
-## function
+## функц
 
 ```php
 <?php
@@ -86,7 +86,7 @@ echo addNumbers(5, 10);
 
 ```
 
-## array
+## Массив
 ```php
 <?php
   $cars = array("Volvo", "BMW", "Toyota");
@@ -94,7 +94,7 @@ echo addNumbers(5, 10);
 ?>
 ```
 
-## array into a JSON object
+## Массивыг JSON объект руу оруулна
 ```php
 <?php
   $age = array("Peter"=>35, "Ben"=>37, "Joe"=>43);
@@ -105,7 +105,7 @@ echo addNumbers(5, 10);
   //{"Peter":35,"Ben":37,"Joe":43}
 ?>
 ```
-## JSON data into a PHP object
+## JSON өгөгдлийг PHP объект руу оруулах
 ```php
 <?php
   $jsonobj = '{"Peter":35,"Ben":37,"Joe":43}';
@@ -115,7 +115,7 @@ echo addNumbers(5, 10);
 ?>
 ```
 
-## PHP Global Variables
+## PHP глобал хувьсагчид
 
 ```php
 $GLOBALS
