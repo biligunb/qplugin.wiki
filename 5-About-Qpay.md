@@ -1,13 +1,13 @@
 # QPAY-н тухай
 QPay төлбөрийн үйлчилгээнд өөрийн үйлчилгээг холбон төлбөр тооцоогоо худалдан QPay QR кодоор авах боломжыг мерчантуудад олгох зорилготой бүтээгдсэн платформ юм.  
+
+![](https://play-lh.googleusercontent.com/gaaUO3bPSfGgDtFR7F5jqhCkS7gepEjt6sQO4MhXp27iYGEmMMkfNV39NeipamNk4g =250x)
 <style type="text/css">
     img {
         width: 250px;
         text-align: center;
     }
 </style>
-![](https://play-lh.googleusercontent.com/gaaUO3bPSfGgDtFR7F5jqhCkS7gepEjt6sQO4MhXp27iYGEmMMkfNV39NeipamNk4g)
-
 ## Дэлгэрэнгүй мэдээлэлийг доорх холбоосуудыг ашиглан авна уу.   
 Үндсэн homepage:  
 https://qpay.mn/
