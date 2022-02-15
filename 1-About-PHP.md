@@ -1,8 +1,7 @@
-## What is PHP?
-- PHP is an acronym for "PHP: Hypertext Preprocessor"
-- PHP is a widely-used, open source scripting language
-- PHP scripts are executed on the server
-- PHP is free to download and use
+### PHP гэж юу вэ? [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/1-About-PHP)
+   - _Script_ маягийн хэл ба ялангуяа _HTML_ кодчилолд суурилж вэб хөгжүүлэлтэнд хэрэглэгддэг хэл юм.
+   - _PHP -> Personal Home Page_ гэсэн үгийн товчлол байсан бөгөөд РНР 3-с хойш **PHP: Hypertext Preprocessor**  болсон
+   - Нээлттэй эхийн (Open Source) бөгөөд ихэвчлэн вэб сервер дээр суурилагдан ажилладаг бөгөөд сервер дээр хөрвүүлэгдсэний дараа РНР кодоос HTML хуудас бүтээгдэн бидэнд харагддаг
 
 ## What is a PHP File?
 
