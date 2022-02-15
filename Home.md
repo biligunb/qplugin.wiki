@@ -15,4 +15,7 @@
    - _WooCommerce_ бол _Wordpress_-н нээлттэй эхийн _(Open Source)_ онлайн худалдааны _**plugin**_ юм.
    - Онлайн дэлгүүр ажиллуулахад зориулагдсан бараг бүх функцуудаар хангагдсан
      - Хялбар (beginner friendly), Төлбөрийн (PayPal, Stripe, Cash on delivery, Credit card...) олон сонголтуудтай
-* [About QPay](https://github.com/biligunb/qplugin/wiki/About-Qpay)
+1. ### QPay.mn гэж юу вэ? [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/About-Qpay)
+   - _QPay QR_ уншиж төлбөрөө хялбар, аюулгүй төлөх боломж
+     - 5-хан секундэд хийх боломжтой
+   - Онлайн худалдаа-д, SMS-р нэхэмжлэх, Интернэт банк ашиглаж болно
