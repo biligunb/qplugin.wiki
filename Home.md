@@ -17,5 +17,6 @@
      - Хялбар (beginner friendly), Төлбөрийн (PayPal, Stripe, Cash on delivery, Credit card...) олон сонголтуудтай
 1. ### QPay.mn гэж юу вэ? [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/5-About-Qpay)
    - _QPay QR_ уншиж төлбөрөө хялбар, аюулгүй төлөх боломж
+     - **QR code = Quick Response code:** way to store the information in an image format.
      - 5-хан секундэд хийх боломжтой
    - Онлайн худалдаа-д, SMS-р нэхэмжлэх, Интернэт банк ашиглаж болно
