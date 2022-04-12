@@ -40,10 +40,18 @@
 7. `Modal` дээр гарч ирсэн `QPay`-ын `QRcode`-ыг утсаар уншуулж төлбөрөө төлнө. Уг `QRcode` нь `120сек` хугацаанд хүчинтэй байна.
 
 ![Screen Shot 2022-04-12 at 17 54 58](https://user-images.githubusercontent.com/25860375/162934477-c2422fbe-a2ca-455a-875e-afc55a99682c.png)
-8. Хэрвээ төлбөр төлөлт амжилттай болвол төлбөр төлөлт амжилттай гэсэн `modal` харуулна.
+8. Хэрвээ төлбөр төлөлт амжилттай болвол төлбөр төлөлт амжилттай гэсэн `modal` харуулна. 
 
 ![Screen Shot 2022-04-12 at 17 55 20](https://user-images.githubusercontent.com/25860375/162934523-bbbb0cc8-3be3-4b21-bd6e-508b5875cc7e.png)
+
+※Хэдэн секундын дараа `order complete` хуудас руу үсэрнэ.
+![Screen Shot 2022-04-12 at 18 14 51](https://user-images.githubusercontent.com/25860375/162938539-d967436e-60b4-4416-9f77-9b748dd1c1d1.png)
+
+
 9. Хэрвээ төлбөр төлөлт амжилтгүй болвол захиалга амжилтгүй болсон `modal` харуулна.
 
 ![Screen Shot 2022-04-12 at 17 56 08](https://user-images.githubusercontent.com/25860375/162934549-acf8c262-fb31-4787-9c3a-80ff73561fe8.png)
+
+※Хэдэн секундын дараа `order view` хуудас руу үсэрнэ.
+![Screen Shot 2022-04-12 at 18 12 48](https://user-images.githubusercontent.com/25860375/162938638-13885698-4f87-4b14-9227-7d3f34c890e4.png)
 
