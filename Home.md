@@ -21,14 +21,6 @@
      - **Deep Link =** аппликэйшнийг зүгээр нээх биш, тодорхой нэг үйлдэл рүү чиглүүлдэг uniform resource identifier (URI) 
    - 5-хан секундэд төлбөрөө төлөх боломжтой
    - Онлайн худалдаа-д, SMS-р нэхэмжлэх, Интернэт банк ашиглаж болно
-1. ### WordPress debug log
-   - Хөгжүүлэлтийн үед debug хийхийн тулд
-     - `/app/public/wp-config.php` файл дээр тохиргоог нэмэх
-       ```
-       /* Write debug log */
-       define( 'WP_DEBUG', true );
-       define( 'WP_DEBUG_LOG', true );
-       define( 'WP_DEBUG_DISPLAY', true );
-       ```
-     - Үүний дараа шинээр үүсэх `/app/public/wp-content/debug.log` файлаас **log**-г харах боломжтой  
-       ![image](https://user-images.githubusercontent.com/26878066/158323419-2a547b4c-79a5-4983-9856-672c2e488b50.png)
+1. ### Хөгжүүлэлт [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/Хөгжүүлэлт)
+   - WordPress debug log тохируулах нь
+   - PHP linter ашиглах нь
