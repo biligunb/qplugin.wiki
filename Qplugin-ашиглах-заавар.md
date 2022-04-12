@@ -3,14 +3,17 @@
 2. [Qpay](http://qpay.mn)-ын эрхтэй байна.
 
 ## Суулгалт
-1. Манай `plugin` [сүүлийн хувилбар](https://github.com/biligunb/qplugin/tree/main/versions)ыг татаж авна.
-2. Өөрийн `wordpress` сайтын `Admin` руу орно.
-3. `Plugins > Add New` цэс рүү орно.
-4. [Qpay gateway]() `plugin`-ыг суулгаад `Active` хийнэ.
-5. `Woocommerce > Settings` цэс рүү орно.
-6. `Payments` таб руу орно.
-7. `QPlugin Gateway`-ын `Manage` товчийг дарна.
-8. Тохиргооны талбаруудыг үнэн зөвөөр бөглөөд хадгална.
+1. Өөрийн `wordpress` сайтын `Admin` руу орно.
+2. `Plugins > Add New` цэс рүү орно.
+![Screen Shot 2022-04-12 at 18 03 06](https://user-images.githubusercontent.com/25860375/162935659-deb98603-901b-4fe5-b6c1-954b86ff8120.png)
+3. [Qpay gateway]() `plugin`-ыг суулгаад `Active` хийнэ.
+4. `Woocommerce > Settings` цэс рүү орно.
+![Screen Shot 2022-04-12 at 18 03 39](https://user-images.githubusercontent.com/25860375/162935738-f29c5bdb-784b-48cf-b1ca-9915f83b95db.png)
+5. `Payments` таб руу орно.
+6. `QPlugin Gateway`-ын `Manage` товчийг дарна.
+![Screen Shot 2022-04-12 at 18 04 00](https://user-images.githubusercontent.com/25860375/162935825-66f4a232-7b13-43bb-a6fc-e77a49c4f3bf.png)
+7. Тохиргооны талбаруудыг үнэн зөвөөр бөглөөд хадгална.
+![Screen Shot 2022-04-12 at 18 04 25](https://user-images.githubusercontent.com/25860375/162935890-ede9e6d2-0771-43d9-993d-ac350f604949.png)
 
 ## Ашиглалт
 1. Өөрийн `wordpress` сайт руу орно.
