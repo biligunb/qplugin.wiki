@@ -13,11 +13,12 @@
 6. `QPlugin Gateway`-ын `Manage` товчийг дарна.
 ![Screen Shot 2022-04-12 at 18 04 00](https://user-images.githubusercontent.com/25860375/162935825-66f4a232-7b13-43bb-a6fc-e77a49c4f3bf.png)
 7. Тохиргооны талбаруудыг үнэн зөвөөр бөглөөд хадгална.
- - Title
- - Description
- - Invoice code (QPay)
- - Production username (QPay)
- - Production password (QPay)
+    - Title
+    - Description
+    - Invoice code (QPay)
+    - Production username (QPay)
+    - Production password (QPay)
+
 ![Screen Shot 2022-04-12 at 18 04 25](https://user-images.githubusercontent.com/25860375/162935890-ede9e6d2-0771-43d9-993d-ac350f604949.png)
 
 ## Ашиглалт
