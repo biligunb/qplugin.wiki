@@ -24,3 +24,6 @@
 1. ### Хөгжүүлэлт [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/Хөгжүүлэлт)
    - WordPress debug log тохируулах нь
    - PHP linter ашиглах нь
+1. ### Qplugin ашиглах заавар [дэлгэрэнгүй](https://github.com/biligunb/qplugin/wiki/7-Qplugin-ашиглах-заавар)
+   - Install & Activate
+   - Configure
